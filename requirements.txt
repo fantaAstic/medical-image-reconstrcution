@@ -1,0 +1,9 @@
+# For CUDA, install matching torch/torchvision builds first:
+# https://pytorch.org/get-started/locally/
+torch>=2.2
+torchvision>=0.17
+numpy>=1.24
+matplotlib>=3.7
+scikit-image>=0.21
+jupyterlab>=4.0
+ipykernel>=6.25
